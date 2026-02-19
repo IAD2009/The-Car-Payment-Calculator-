@@ -1,0 +1,27 @@
+
+#include <iostream>
+
+int main() {
+double loanpayment;
+std::cout << "How much do you pay for loans monthly? "; // 4-7 is storing how much you pay for loans in a month to add to the total later
+std::cin >> loanpayment;
+double insurance;
+std::cout << "How much do you pay for insurance monthly? "; // 8-10 will store how much you pay for insurance and add it to the total
+std::cin >> insurance;
+double gas;
+std::cout << "How much do you pay for gas monthly? "; // 11-13 will store how much you pay for gas and add it to the total
+std::cin >> gas;
+double oil;
+std::cout << "How much do you pay for oil monthly? "; // 14-16 will store how much you pay for oil and add it to the total
+std::cin >> oil;
+double tires;
+std::cout << "How much do you pay for new tires monthly? "; // 17-19 will store how much you pay for tires and add it to the total
+std::cin >> tires;
+double maintenance;
+std::cout << "How much do you pay for maintenance on your car monthly? "; // 20-22 will store how much you pay for maintenance and add it to the total
+std::cin >> maintenance;
+double Mtotal = loanpayment + insurance + gas + oil + tires + maintenance;  
+double Atotal = Mtotal * 12; 
+std::cout << "Your monthly spending on your car is " << Mtotal << " your annual spending on your car is " << Atotal;
+    return 0;
+}
